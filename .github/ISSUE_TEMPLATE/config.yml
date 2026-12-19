@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and discussions / 提问与交流
+    url: https://github.com/tw93/Clam/discussions
+    about: Ask how to set up Clam, share multi-agent workflows, or discuss ideas / 提问、分享多 Agent 工作流或交流用法
+  - name: Purchase, license, and refund support / 购买、授权与退款
+    url: https://github.com/tw93/Clam#feedback
+    about: Email hi@clam.day for license keys, seats, invoices, or 14-day refunds / 授权码、设备名额、发票或 14 天退款请发邮件到 hi@clam.day
+  - name: Security reports / 安全问题反馈
+    url: https://github.com/tw93/Clam/blob/main/.github/SECURITY.md
+    about: Report a suspected vulnerability privately instead of opening a public issue / 安全漏洞请私下反馈，不要发在公开 Issue 里

@@ -1,0 +1,125 @@
+name: Bug report / 问题反馈
+description: Report a bug in Clam for Mac, iPhone, iPad, or Android / 反馈 Clam Mac 版或手机端的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem with **Clam**.
+
+        Clam is a paid native Mac app with free iPhone, iPad, and Android companion apps. This repository is the official channel for guides, bug reports, feature requests, and issue tracking. It does not contain the app's source code.
+
+        First update to the latest release, reopen Clam, and check whether the problem still happens. Issues are public. Keep license keys, API keys, order numbers, and private paths out of screenshots and logs. For purchase, activation, refund, or security questions, email **hi@clam.day** instead.
+
+        感谢反馈 **Clam** 的问题。Clam 是买断制原生 Mac App（iPhone、iPad 与 Android 伴侣 App 免费），本仓库仅用于使用指南、问题收集与进度跟进，不包含应用源码。
+
+        反馈前请先在「检查更新」里升到最新版并重新打开确认是否复现。Issue 为公开内容，截图与日志请务必去掉授权码、API Key、订单号与私人路径；购买、激活、退款或安全漏洞请直接发邮件到 **hi@clam.day**。
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform / 平台
+      options:
+        - Mac app
+        - iPhone / iPad app
+        - Android app
+        - Remote Mac / Linux host (SSH)
+        - Website / docs (clam.day)
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Clam version / Clam 版本
+      description: Shown in Settings > About (Mac) or Settings (phone) / 在设置 › 关于中查看
+      placeholder: "0.11.0 (30)"
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version and device / 系统版本与设备
+      placeholder: "macOS 15.6 (MacBook Pro M4) / iOS 18.4 / Android 15"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Coding agent / 使用的 Agent
+      options:
+        - All / General
+        - Claude
+        - Codex
+        - Grok Build (Cursor)
+        - Antigravity
+        - DeepSeek Harness
+        - GitHub Copilot
+        - OpenCode
+        - Pi
+        - Custom Model Service (API Key)
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area / 问题模块
+      options:
+        - Conversation & rendering / 对话与渲染
+        - Approvals & notifications / 权限审批与通知
+        - Phone pairing & relay / 手机配对与中继
+        - Multiple Macs & SSH / 多台主机与 SSH
+        - Automations & schedules / 定时任务
+        - Background tasks & terminal / 后台任务与终端
+        - Quota & balances / 额度与余额
+        - Changes & Git diff / 改动与 Diff
+        - Context & handoff / 上下文与换模型交接
+        - Activation & license / 激活与授权
+        - Download & update / 下载与更新
+        - Other / 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / 遇到了什么问题？
+      description: Describe what went wrong and what you expected / 说明实际发生的现象和你的预期
+      placeholder: "Clam did..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Tell us how to trigger it, and note if it happens intermittently / 说明怎样触发，偶发问题也可以注明
+      placeholder: |
+        1. Open Clam
+        2. ...
+        3. See ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or redacted diagnostics / 截图或脱敏诊断信息
+      description: Optional. On Mac, Settings > About > Copy Diagnostics redacts personal paths and output automatically. Still double-check before posting / 可选。Mac 端可在「设置 › 关于 › 复制诊断信息」获取已脱敏报告，发布前仍请再确认不含隐私信息。
+      placeholder: "Drag screenshots here, or paste redacted diagnostics."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before submitting / 提交前确认
+      options:
+        - label: I updated to the latest version, reopened Clam, and reproduced the issue, or explained why I cannot update / 已更新到最新版并重启复现，或已说明无法更新的原因
+          required: true
+        - label: I removed license keys, API keys, order numbers, and personal data / 已移除授权码、API Key、订单号与个人隐私信息
+          required: true
