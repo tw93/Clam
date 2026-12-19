@@ -48,6 +48,9 @@
 - [Claude 触发 5 小时限额怎么办：跨 Agent 交接与 Git Worktree 实战](https://clam.day/zh/blog/claude-rate-limit-agent-handoff?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：额度撞墙时不丢上下文继续干活。
 - [用第三方客户端跑 Claude、Antigravity、Codex 会被封号吗](https://clam.day/zh/blog/coding-agent-ban-rules-terms?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：各家条款红线与凭据安全边界。
 - [Mac 上怎么让 Claude Code 和 Codex 定时跑任务](https://clam.day/zh/blog/schedule-claude-codex-on-mac?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：定时提示词、权限策略与休眠机制。
+- [Claude Code 上下文满了怎么办：什么时候 /compact，什么时候开新上下文](https://clam.day/zh/blog/claude-code-context-limit-fresh-session?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：零额外额度交接、溢出自动重试与过程折叠。
+- [跨多台 Mac 和 Linux 服务器管理 Coding Agent：SSH 配对与单窗口切换](https://clam.day/zh/blog/manage-multiple-macs-ssh-coding-agents?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：一次 SSH 引导、指纹锁定 TLS 与 `⌃⌘[` / `⌃⌘]` 切主机。
+- [Claude Code 和 Codex 的后台任务与子 Agent 在 Mac 上怎么管](https://clam.day/zh/blog/coding-agent-background-tasks-subagents-mac?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：实时后台日志、终端运行指示点与进程组清理。
 - [AI 改完代码，提交前怎么审 Diff](https://clam.day/zh/blog/review-ai-code-changes-before-commit?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：实时改动清单与跨模型只读 Review。
 - [局域网、Tailscale 还是加密中继：手机远程连 Mac Coding Agent 方案对比](https://clam.day/zh/blog/tailscale-vs-relay-remote-coding-agents?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme)：局域网直连与端到端加密中继原理。
 
