@@ -3,15 +3,15 @@
 [English](README.md) · 简体中文 · [Deutsch](README.de.md) · [Français](README.fr.md) · [Nederlands](README.nl.md)
 
 > **Clam 官方问题反馈与使用指南仓库。**
-> Clam 是一款买断制原生 Mac 应用，配套免费的 iPhone、iPad 与 Android 伴侣 App。本仓库仅用于沉淀官方文档、收集产品 Bug、功能建议与跟进处理进度，不包含应用源码。
+> Clam 是一款闭源、一次买断的原生 Mac 应用，配套免费的 iPhone、iPad 与 Android 伴侣 App。本仓库仅用于沉淀官方文档、收集产品 Bug、功能建议与跟进处理进度，不包含应用源码。
 
-**Clam** 是专为 Apple Silicon Mac 打造的原生轻量 Coding Agent 客户端：在一个 Swift 窗口里并行运行 **Claude**、**Codex**、**Grok Build**、**Antigravity**、**DeepSeek Harness**、**GitHub Copilot**、**OpenCode** 与 **Pi**，由独立的 Rust 后台引擎 `clamd` 托管进程。关闭或更新 Clam 不会打断正在干活的 Agent，等你确认的会话自动置顶，出门也能在手机通知上直接审批命令、查看 Diff 与回复。
+**Clam** 是专为 Apple Silicon Mac 打造的原生轻量 Coding Agent 客户端：在一个 Swift 窗口里并行运行 **Claude**、**Codex**、**Grok Build**、**Cursor**、**Antigravity**、**DeepSeek Harness**、**GitHub Copilot**、**OpenCode** 与 **Pi**，由独立的 Rust 后台引擎 `clamd` 托管进程。关闭或更新 Clam 不会打断正在干活的 Agent，等你确认的会话自动置顶，出门也能在手机通知上直接审批命令、查看 Diff 与回复。
 
 ## 下载 Clam
 
 | 平台 | 系统要求 | 下载地址 | 使用说明 |
 | --- | --- | --- | --- |
-| **Mac** | macOS 15 及以上，Apple Silicon | [clam.day](https://clam.day/zh/?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [直接下载 DMG](https://clam.day/download?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) | [帮助文档](https://clam.day/zh/help?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
+| **Mac** | macOS 15 及以上，Apple Silicon | [clam.day](https://clam.day/zh/?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [直接下载 DMG](https://clam.day/download?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · `brew install --cask tw93/tap/clam` | [帮助文档](https://clam.day/zh/help?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 | **iPhone / iPad** | iOS / iPadOS 18 及以上，免费 | [App Store](https://apps.apple.com/app/id6841946043) | [手机端说明](https://clam.day/zh/#mobile?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 | **Android** | Android 9 及以上，免费 | [直接下载 APK](https://clam.day/download/android?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Google Play 测试版](https://play.google.com/apps/testing/day.clam.mobile) | [手机端说明](https://clam.day/zh/#mobile?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 
@@ -23,13 +23,13 @@
 
 | 能力 | 核心体验 |
 | --- | --- |
-| **八款 Agent 同屏并行** | 在一个窗口里按项目运行 Claude、Codex、Grok Build、Antigravity、DeepSeek Harness、GitHub Copilot、OpenCode 和 Pi，并支持导入已有 CLI 历史会话。 |
+| **九款 Agent 同屏并行** | 在一个窗口里按项目运行 Claude、Codex、Grok Build、Cursor、Antigravity、DeepSeek Harness、GitHub Copilot、OpenCode 和 Pi，并支持导入已有 CLI 历史会话。 |
 | **待确认置顶与手机审批** | 卡在权限确认的会话自动顶到最前，卡片展示命令与行级 Diff；Mac 上一键放行，离开电脑也能直接在 iPhone / Android 通知上允许或回复。 |
-| **额度用完换模型继续** | 某个 Agent 触发 5 小时或周额度上限时，一键换其他可用模型带上上下文与改动继续做，或让另一个 Agent 做只读 Code Review。 |
+| **额度用完换模型继续** | 某个 Agent 触发 5 小时或周额度上限时，一键换其他可用模型带上上下文与改动继续做，或通过命令行 `clam review <agent>` 请第二个 Agent 做只读 Code Review。 |
 | **定时任务与后台监控** | 按小时、每天或每周自动发送定时提示词；输入框上方实时查看 Agent 后台命令日志，收起终端时顶栏小点提示你的 Shell 是否仍在运行。 |
 | **多台 Mac 与 Linux 主机** | 通过 SSH 连接 Mac mini 或 Linux 服务器，按 `⌃⌘[` 与 `⌃⌘]` 双向切换，不在当前屏幕的主机有会话等你时照样通知。 |
 | **实时 Diff 与 Worktree** | 右侧栏实时列出改过的文件与行级 Diff、未提交和未推送数量，支持独立 Git Worktree 并行开发互不干扰。 |
-| **原生轻量** | SwiftUI + AppKit 界面搭配独立 Rust 引擎：14.4 MB 安装包、日常内存约 110 MB、0.6 秒冷启动。 |
+| **原生轻量** | SwiftUI + AppKit 界面搭配独立 Rust 引擎：15.6 MB 安装包、空载含 `clamd` 约 49 MB 内存（使用中会升高）、M2 Pro 上 0.4 秒出现首个窗口。 |
 
 ## 快速开始
 

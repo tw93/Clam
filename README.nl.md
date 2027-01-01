@@ -3,15 +3,15 @@
 [English](README.md) · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · Nederlands
 
 > **Officiële feedback- en issue-tracker voor Clam.**
-> Clam is een betaalde native Mac-app met gratis companion-apps voor iPhone, iPad en Android. Deze repository is uitsluitend bedoeld voor handleidingen, bugmeldingen, functieverzoeken en het volgen van meldingen. Ze bevat geen broncode van de app.
+> Clam is een closed-source, eenmalig betaalde native Mac-app met gratis companion-apps voor iPhone, iPad en Android. Deze repository is uitsluitend bedoeld voor handleidingen, bugmeldingen, functieverzoeken en het volgen van meldingen. Ze bevat geen broncode van de app.
 
-**Clam** is een native, lichte client voor je coding agents op Apple Silicon Macs: draai **Claude**, **Codex**, **Grok Build**, **Antigravity**, **DeepSeek Harness**, **GitHub Copilot**, **OpenCode** en **Pi** in één Swift-venster op een aparte Rust-achtergrondengine (`clamd`). Clam sluiten of updaten onderbreekt geen lopende agents, wachtende sessies komen bovenaan en je kunt diffs bekijken, opdrachten goedkeuren en antwoorden vanaf iPhone, iPad of Android.
+**Clam** is een native, lichte client voor je coding agents op Apple Silicon Macs: draai **Claude**, **Codex**, **Grok Build**, **Cursor**, **Antigravity**, **DeepSeek Harness**, **GitHub Copilot**, **OpenCode** en **Pi** in één Swift-venster op een aparte Rust-achtergrondengine (`clamd`). Clam sluiten of updaten onderbreekt geen lopende agents, wachtende sessies komen bovenaan en je kunt diffs bekijken, opdrachten goedkeuren en antwoorden vanaf iPhone, iPad of Android.
 
 ## Clam downloaden
 
 | Platform | Vereisten | Download | Hulp |
 | --- | --- | --- | --- |
-| **Mac** | macOS 15 of nieuwer, Apple Silicon | [clam.day](https://clam.day/nl/?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Directe DMG](https://clam.day/download?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) | [Hulp](https://clam.day/nl/help?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
+| **Mac** | macOS 15 of nieuwer, Apple Silicon | [clam.day](https://clam.day/nl/?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Directe DMG](https://clam.day/download?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · `brew install --cask tw93/tap/clam` | [Hulp](https://clam.day/nl/help?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 | **iPhone & iPad** | iOS / iPadOS 18 of nieuwer, gratis | [App Store](https://apps.apple.com/app/id6841946043) | [Mobiele app](https://clam.day/nl/#mobile?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 | **Android** | Android 9 of nieuwer, gratis | [Directe APK](https://clam.day/download/android?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Google Play bèta](https://play.google.com/apps/testing/day.clam.mobile) | [Mobiele app](https://clam.day/nl/#mobile?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 
@@ -23,13 +23,13 @@ Gemaakt en onderhouden door [Tw93](https://github.com/tw93). Clam start de offic
 
 | Onderdeel | Mogelijkheden |
 | --- | --- |
-| **Acht agents in één venster** | Claude, Codex, Grok Build, Antigravity, DeepSeek Harness, GitHub Copilot, OpenCode en Pi gegroepeerd per project, met import van eerdere CLI-sessies. |
+| **Negen agents in één venster** | Claude, Codex, Grok Build, Cursor, Antigravity, DeepSeek Harness, GitHub Copilot, OpenCode en Pi gegroepeerd per project, met import van eerdere CLI-sessies. |
 | **Goedkeuringen voorop** | Sessies die op jou wachten staan bovenaan met opdracht- en diff-kaarten. Sta toe of weiger met één klik op Mac of direct vanuit telefoonmeldingen. |
-| **Wisselen van model** | Raakt een limiet op, dan ga je verder met een ander model inclusief gesprek en wijzigingen, of vraag je een tweede agent om een alleen-lezen code-review. |
+| **Wisselen van model** | Raakt een limiet op, dan ga je verder met een ander model inclusief gesprek en wijzigingen, of vraag je via `clam review <agent>` een alleen-lezen code-review aan. |
 | **Automatiseringen & achtergrondtaken** | Plan prompts per uur, dag of week, bekijk live logboeken van achtergrondopdrachten en zie via het terminalpuntje of je eigen shell nog draait. |
 | **Meerdere Macs & Linux-hosts** | Verbind extra Macs of Linux-servers via SSH, schakel met `⌃⌘[` en `⌃⌘]` en ontvang meldingen van hosts die je niet open hebt staan. |
 | **Diffs & worktrees** | Overzicht van gewijzigde bestanden met regel-diffs, aantallen niet-gecommitte bestanden en geïsoleerde Git-worktrees. |
-| **Native & licht** | SwiftUI + AppKit met Rust-daemon (`clamd`): 14,4 MB DMG, rond 110 MB geheugen inclusief `clamd`, 0,6 s starttijd. |
+| **Native & licht** | SwiftUI + AppKit met Rust-daemon (`clamd`): 15,6 MB DMG, rond 49 MB leeg geheugen inclusief `clamd` vóór projecten of sessies (meer in gebruik), 0,4 s tot het eerste venster op een M2 Pro. |
 
 ## Snel starten
 

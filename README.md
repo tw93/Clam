@@ -3,15 +3,15 @@
 English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Nederlands](README.nl.md)
 
 > **Official feedback and issue tracker for Clam.**
-> Clam is a paid native Mac app with free iPhone, iPad, and Android companion apps. This repository is the official place to read guides, report bugs, suggest improvements, and follow progress. It does not contain the app's source code.
+> Clam is a closed-source, paid-once native Mac app with free iPhone, iPad, and Android companion apps. This repository is the official place to read guides, report bugs, suggest improvements, and follow progress. It does not contain the app's source code.
 
-**Clam** is a native, light client for your coding agents on Apple Silicon Macs: run **Claude**, **Codex**, **Grok Build**, **Antigravity**, **DeepSeek Harness**, **GitHub Copilot**, **OpenCode**, and **Pi** in one Swift window backed by a Rust background engine (`clamd`). Closing or updating Clam never interrupts a running agent, waiting sessions rise to the top, and you can inspect diffs, allow or deny permissions, and send replies right from your iPhone, iPad, or Android phone.
+**Clam** is a native, light client for your coding agents on Apple Silicon Macs: run **Claude**, **Codex**, **Grok Build**, **Cursor**, **Antigravity**, **DeepSeek Harness**, **GitHub Copilot**, **OpenCode**, and **Pi** in one Swift window backed by a Rust background engine (`clamd`). Closing or updating Clam never interrupts a running agent, waiting sessions rise to the top, and you can inspect diffs, allow or deny permissions, and send replies right from your iPhone, iPad, or Android phone.
 
 ## Get Clam
 
 | Platform | Requirements | Download | Guide |
 | --- | --- | --- | --- |
-| **Mac** | macOS 15 or later, Apple Silicon | [clam.day](https://clam.day/?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Direct DMG](https://clam.day/download?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) | [Help](https://clam.day/help?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
+| **Mac** | macOS 15 or later, Apple Silicon | [clam.day](https://clam.day/?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Direct DMG](https://clam.day/download?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · `brew install --cask tw93/tap/clam` | [Help](https://clam.day/help?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 | **iPhone & iPad** | iOS / iPadOS 18 or later, free | [App Store](https://apps.apple.com/app/id6841946043) | [Mobile guide](https://clam.day/#mobile?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 | **Android** | Android 9 or later, free | [Direct APK](https://clam.day/download/android?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) · [Google Play beta](https://play.google.com/apps/testing/day.clam.mobile) | [Mobile guide](https://clam.day/#mobile?utm_source=github.com&utm_medium=referral&utm_campaign=clam-readme) |
 
@@ -23,13 +23,13 @@ Created and maintained by [Tw93](https://github.com/tw93). Clam runs the officia
 
 | Area | Highlights |
 | --- | --- |
-| **Eight agents, one window** | Run Claude, Codex, Grok Build, Antigravity, DeepSeek Harness, GitHub Copilot, OpenCode, and Pi side by side by project, or import earlier CLI sessions without modifying their original files. |
+| **Nine agents, one window** | Run Claude, Codex, Grok Build, Cursor, Antigravity, DeepSeek Harness, GitHub Copilot, OpenCode, and Pi side by side by project, or import earlier CLI sessions without modifying their original files. |
 | **Approvals first** | Sessions waiting for permission rise to the top with inline command and diff cards. Approve or deny with one click on Mac or straight from iPhone and Android notifications. |
-| **Switch model and continue** | When an agent hits its 5-hour or weekly quota, hand the session off to another available model with its conversation and project changes intact, or ask a second agent for a read-only code review. |
+| **Switch model and continue** | When an agent hits its 5-hour or weekly quota, hand the session off to another available model with its conversation and project changes intact, or run a read-only second-opinion review via `clam review <agent>`. |
 | **Automations & background work** | Schedule hourly, daily, or weekly prompts in dedicated sessions, watch live agent background logs above the composer, and see a quiet terminal dot when your own shell has a running process. |
 | **Several Macs & Linux hosts** | Connect secondary Macs or Linux servers over SSH, switch hosts with `⌃⌘[` and `⌃⌘]`, and receive waiting notifications from machines you are not currently viewing. |
 | **Changes & worktrees** | Inspect every changed file with line-level diffs, uncommitted and unpushed counts at a glance, and isolated Git worktrees for parallel work. |
-| **Native & light** | SwiftUI and AppKit frontend plus a Rust daemon (`clamd`): 14.4 MB DMG download, ~110 MB everyday memory including `clamd`, and 0.6s cold launch. |
+| **Native & light** | SwiftUI and AppKit frontend plus a Rust daemon (`clamd`): 15.6 MB DMG download, about 49 MB idle memory including `clamd` before any projects or sessions (more in use), and 0.4s to the first window on an M2 Pro. |
 
 ## Quick start
 
