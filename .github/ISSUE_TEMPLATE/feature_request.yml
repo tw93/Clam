@@ -6,74 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Share an idea for **Clam**.
+        Clam is built to stay quiet, light, and simple. Concrete workflow pain points help much more than feature checklists; please check the latest release first.
 
-        Clam is built to stay quiet, light, and simple. Concrete workflow problems help much more than long feature wishlists. Before opening a request, update to the latest release and check whether it is already supported.
-
-        欢迎给 **Clam** 提建议。Clam 追求原生轻量与克制易用，具体的使用痛点比功能清单更有帮助；提建议前请先确认最新版里是否已有该能力。
-
-  - type: dropdown
-    id: platform
-    attributes:
-      label: Platform / 平台
-      options:
-        - All platforms / 全平台
-        - Mac app
-        - iPhone / iPad app
-        - Android app
-        - Remote Mac / Linux host
-        - Website / docs
-    validations:
-      required: true
-
-  - type: dropdown
-    id: area
-    attributes:
-      label: Area / 所属模块
-      options:
-        - Conversation & rendering / 对话与渲染
-        - Approvals & notifications / 权限审批与通知
-        - Phone pairing & remote / 手机端与远程控制
-        - Multiple Macs & SSH / 多台主机与 SSH
-        - Automations / 定时任务
-        - Coding agent support / Agent 适配
-        - Quota & balances / 额度与余额
-        - Changes & Git workflow / 改动与 Git
-        - Onboarding & settings / 引导与设置
-        - Other / 其他
-    validations:
-      required: true
+        Clam 追求原生轻量与克制易用，具体的使用痛点比功能清单更有帮助；提交前请先确认最新版是否已支持。
 
   - type: textarea
     id: problem
     attributes:
-      label: What workflow is hard today? / 当前什么场景不好用？
-      description: Describe what you are trying to do and where Clam falls short / 说明你想完成什么事，以及现在哪里卡住
+      label: What workflow is hard today, and how should Clam handle it? / 当前什么场景不顺手，你希望怎么改？
+      description: Describe your scenario, a minimal solution, and optional screenshots or examples / 说明使用痛点与你期望的克制做法，可直接拖入截图或参考示例
+      placeholder: "When I ..., I wish Clam would ..."
     validations:
       required: true
-
-  - type: textarea
-    id: proposal
-    attributes:
-      label: What would you like Clam to do? / 你期望 Clam 怎么做？
-      description: Describe a clean, minimal solution / 说说你认为最自然、克制的做法
-    validations:
-      required: true
-
-  - type: textarea
-    id: workaround
-    attributes:
-      label: Current workaround or examples / 当前替代做法或示例
-      description: Optional screenshots, links, or workflow notes / 可选，附截图或说明你现在怎么绕过
-    validations:
-      required: false
-
-  - type: checkboxes
-    id: checklist
-    attributes:
-      label: Before submitting / 提交前确认
-      options:
-        - label: I checked the latest Clam release and existing issues to make sure this is not already covered / 已检查最新版与已有 Issue，确认尚未覆盖
-          required: true
-        - label: I did not include license keys, API keys, or private data / 未包含授权码、API Key 或隐私信息
-          required: true
